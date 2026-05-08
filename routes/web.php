@@ -11,3 +11,7 @@ use App\Http\Controllers\StudentController;
 Route::get('/students', [StudentController::class, 'index']);
 Route::get('/students/{id}', [StudentController::class, 'show']);
 Route::get('/about', [StudentController::class, 'about']);
+
+
+use App\Http\Controllers\ProductController; 
+Route::resource('products', ProductController::class);
